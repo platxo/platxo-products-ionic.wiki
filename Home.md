@@ -1,1 +1,1 @@
-Welcome to the platxo-products-ionic wiki!
+platxo-products-ionic es la app que manejara todo lo relacionado con inventario
