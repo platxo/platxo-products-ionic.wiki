@@ -1,5 +1,7 @@
-> platxo-products-ionic es la app que manejara todo lo relacionado con inventario en el frontend con un CRUD
+![Platxo](https://avatars1.githubusercontent.com/u/17076596?v=3&s=200)
 
 
-***
+> **platxo-products-ionic** es la app de **Inventario** que implementa el CRUD de productos
+
+
 
