@@ -1,13 +1,16 @@
 platxo-products-ionic Wiki
 
 
-Dependencias
-    * productsControllers
-    * productsServicess
-    * productsRoutes
+###Dependencias
 
-controllers
-    * productController
+  * productsControllers
+  * productsServicess
+  * productsRoutes
+
+####controllers
+
+  * productController
     
-services
-    * productController
+####services
+
+  * productController
