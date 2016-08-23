@@ -17,4 +17,8 @@ Tareas  por hacer:
      * customer
      * state bool tooggle
      
+ * Orden de inyección en app.js (orden  de tabs)
+ * imagen-thumbnail list 
+ * footer en el listar con nombre de la app actual
+ * implementar modales
 
